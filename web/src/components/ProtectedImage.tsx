@@ -8,17 +8,17 @@ type Props = ImageProps & {
 };
 
 /**
- * Artwork image with basic protection against casual download:
- * - blocks right-click context menu
- * - blocks drag
- * - blocks text selection on the image
- * Note: determined users can still capture via screenshot / devtools.
+ * Imagen de obra con protección básica:
+ * - bloquea clic derecho
+ * - bloquea arrastre
  */
 export default function ProtectedImage({ className = "", onContextMenu, ...props }: Props) {
   const handleContext = useCallback(
     (e: React.MouseEvent) => {
       e.preventDefault();
-      onContextMenu?.(e);
+      if (onContextMenu) {
+        onContextMenu(e as React.MouseEvent<HTMLImageElement>);
+      }
     },
     [onContextMenu]
   );
