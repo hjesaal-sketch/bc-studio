@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "obras": "Obras",
+    "espacio": "En espacio",
+    "estudio": "Estudio",
+    "journal": "Journal",
+    "contacto": "Contacto"
+  },
+  "hero": {
+    "label": "PINTURA CONTEMPORÁNEA",
+    "tagline": "materia contenida, calma visual",
+    "subtitle": "Una pintura que no grita: permanece.",
+    "cta": "Ver catálogo de obras"
+  },
+  "obras": {
+    "label": "01 · CATÁLOGO",
+    "title": "Obras",
+    "all": "Todas",
+    "cap1": "Capítulo I",
+    "cap2": "Capítulo II",
+    "pending": "DATOS POR CONFIRMAR",
+    "untitled": "Sin título"
+  },
+  "espacio": {
+    "label": "02 · EN ESPACIO",
+    "quote": "La materia no cubre: revela.",
+    "desc": "Así se ve una obra de gran formato en un interior."
+  },
+  "estudio": {
+    "label": "03 · ESTUDIO",
+    "title": "Atmósfera, memoria y estructura interior.",
+    "bio": "Breidy Cobo construye una pintura íntima, matérica y emocional. Su lenguaje visual se mueve entre la serenidad, la vibración contenida y una sensibilidad contemporánea que prioriza atmósfera, memoria y estructura interior.",
+    "practica": "PRÁCTICA",
+    "practicaValue": "Pintura contemporánea",
+    "paleta": "PALETA",
+    "paletaValue": "Grafito, gris, tinta",
+    "redes": "REDES",
+    "formacion": "FORMACIÓN",
+    "colecciones": "COLECCIONES",
+    "placeholder": "PLACEHOLDER · POR CONFIRMAR"
+  },
+  "journal": {
+    "label": "04 · JOURNAL DEL ESTUDIO",
+    "exposiciones": "EXPOSICIONES · PLACEHOLDER",
+    "exposicionesDesc": "Aquí va la lista de exposiciones individuales, colectivas y prensa. Se llena solo con datos que confirme la artista."
+  },
+  "contacto": {
+    "label": "05 · COLECCIONISTAS",
+    "title": "HABLEMOS DE TU OBRA",
+    "subtitle": "Obra disponible, encargos, exposiciones y colaboraciones.",
+    "cta": "Escribir por Instagram"
+  },
+  "footer": {
+    "rights": "© Breidy Cobo · Pintura contemporánea"
+  },
+  "meta": {
+    "title": "Breidy Cobo · Pintura contemporánea",
+    "description": "Sitio oficial de la artista venezolana Breidy Cobo, radicada en Jena, Alemania. Pintura contemporánea de atmósfera, materia y calma visual."
+  }
+}

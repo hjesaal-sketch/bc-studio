@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "obras": "Werke",
+    "espacio": "Im Raum",
+    "estudio": "Atelier",
+    "journal": "Journal",
+    "contacto": "Kontakt"
+  },
+  "hero": {
+    "label": "ZEITGENÖSSISCHE MALEREI",
+    "tagline": "gebundene Materie, visuelle Ruhe",
+    "subtitle": "Eine Malerei, die nicht schreit: sie bleibt.",
+    "cta": "Werkkatalog ansehen"
+  },
+  "obras": {
+    "label": "01 · KATALOG",
+    "title": "Werke",
+    "all": "Alle",
+    "cap1": "Kapitel I",
+    "cap2": "Kapitel II",
+    "pending": "DATEN NOCH ZU BESTÄTIGEN",
+    "untitled": "Ohne Titel"
+  },
+  "espacio": {
+    "label": "02 · IM RAUM",
+    "quote": "Die Materie bedeckt nicht: sie enthüllt.",
+    "desc": "So wirkt ein großformatiges Werk in einem Interieur."
+  },
+  "estudio": {
+    "label": "03 · ATELIER",
+    "title": "Atmosphäre, Erinnerung und innere Struktur.",
+    "bio": "Breidy Cobo entwickelt eine intime, materielle und emotionale Malerei. Ihre visuelle Sprache bewegt sich zwischen Gelassenheit, gebundener Vibration und einer zeitgenössischen Sensibilität, die Atmosphäre, Erinnerung und innere Struktur priorisiert.",
+    "practica": "PRAXIS",
+    "practicaValue": "Zeitgenössische Malerei",
+    "paleta": "PALETTE",
+    "paletaValue": "Graphit, Grau, Tinte",
+    "redes": "SOCIAL MEDIA",
+    "formacion": "AUSBILDUNG",
+    "colecciones": "SAMMLUNGEN",
+    "placeholder": "PLATZHALTER · NOCH ZU BESTÄTIGEN"
+  },
+  "journal": {
+    "label": "04 · ATELIER-JOURNAL",
+    "exposiciones": "AUSSTELLUNGEN · PLATZHALTER",
+    "exposicionesDesc": "Liste der Einzel- und Gruppenausstellungen sowie Presse. Wird nur mit von der Künstlerin bestätigten Daten gefüllt."
+  },
+  "contacto": {
+    "label": "05 · SAMMLER",
+    "title": "SPRECHEN WIR ÜBER DEIN WERK",
+    "subtitle": "Verfügbare Werke, Aufträge, Ausstellungen und Kooperationen.",
+    "cta": "Über Instagram schreiben"
+  },
+  "footer": {
+    "rights": "© Breidy Cobo · Zeitgenössische Malerei"
+  },
+  "meta": {
+    "title": "Breidy Cobo · Zeitgenössische Malerei",
+    "description": "Offizielle Website der venezolanischen Künstlerin Breidy Cobo, ansässig in Jena, Deutschland. Zeitgenössische Malerei von Atmosphäre, Materie und visueller Ruhe."
+  }
+}

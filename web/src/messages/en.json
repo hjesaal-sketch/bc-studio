@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "obras": "Works",
+    "espacio": "In space",
+    "estudio": "Studio",
+    "journal": "Journal",
+    "contacto": "Contact"
+  },
+  "hero": {
+    "label": "CONTEMPORARY PAINTING",
+    "tagline": "contained matter, visual calm",
+    "subtitle": "A painting that does not shout: it remains.",
+    "cta": "View works catalogue"
+  },
+  "obras": {
+    "label": "01 · CATALOGUE",
+    "title": "Works",
+    "all": "All",
+    "cap1": "Chapter I",
+    "cap2": "Chapter II",
+    "pending": "DETAILS TO BE CONFIRMED",
+    "untitled": "Untitled"
+  },
+  "espacio": {
+    "label": "02 · IN SPACE",
+    "quote": "Matter does not cover: it reveals.",
+    "desc": "This is how a large-format work looks in an interior."
+  },
+  "estudio": {
+    "label": "03 · STUDIO",
+    "title": "Atmosphere, memory and inner structure.",
+    "bio": "Breidy Cobo builds an intimate, material and emotional painting. Her visual language moves between serenity, contained vibration and a contemporary sensibility that prioritises atmosphere, memory and inner structure.",
+    "practica": "PRACTICE",
+    "practicaValue": "Contemporary painting",
+    "paleta": "PALETTE",
+    "paletaValue": "Graphite, grey, ink",
+    "redes": "SOCIALS",
+    "formacion": "BACKGROUND",
+    "colecciones": "COLLECTIONS",
+    "placeholder": "PLACEHOLDER · TO BE CONFIRMED"
+  },
+  "journal": {
+    "label": "04 · STUDIO JOURNAL",
+    "exposiciones": "EXHIBITIONS · PLACEHOLDER",
+    "exposicionesDesc": "List of solo and group exhibitions and press. Filled only with data confirmed by the artist."
+  },
+  "contacto": {
+    "label": "05 · COLLECTORS",
+    "title": "LET'S TALK ABOUT YOUR WORK",
+    "subtitle": "Available works, commissions, exhibitions and collaborations.",
+    "cta": "Message on Instagram"
+  },
+  "footer": {
+    "rights": "© Breidy Cobo · Contemporary painting"
+  },
+  "meta": {
+    "title": "Breidy Cobo · Contemporary painting",
+    "description": "Official website of Venezuelan artist Breidy Cobo, based in Jena, Germany. Contemporary painting of atmosphere, matter and visual calm."
+  }
+}
