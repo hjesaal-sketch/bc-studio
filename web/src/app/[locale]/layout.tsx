@@ -28,7 +28,7 @@ export default async function LocaleLayout({
     <NextIntlClientProvider messages={messages}>
       <div className="min-h-screen">
         <Sidebar />
-        <main className="ml-[250px]">{children}</main>
+        <main className="pt-14 lg:pt-0 lg:ml-[250px]">{children}</main>
       </div>
     </NextIntlClientProvider>
   );
