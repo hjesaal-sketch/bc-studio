@@ -1,8 +1,11 @@
-"use client";
-
 import ObrasCatalogue from "./ObrasCatalogue";
+import type { Work } from "@/types/sanity";
 
-/** Preview on the home page (limited works + link to full catalogue) */
-export default function Obras() {
-  return <ObrasCatalogue limit={6} />;
+type Props = {
+  works: Work[];
+  imageUrls?: Record<string, string>;
+};
+
+export default function Obras({ works, imageUrls }: Props) {
+  return <ObrasCatalogue works={works} limit={6} imageUrls={imageUrls} />;
 }

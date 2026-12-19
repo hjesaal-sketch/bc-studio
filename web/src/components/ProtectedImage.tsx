@@ -7,12 +7,11 @@ type Props = ImageProps & {
   className?: string;
 };
 
-/**
- * Imagen de obra con protección básica:
- * - bloquea clic derecho
- * - bloquea arrastre
- */
-export default function ProtectedImage({ className = "", onContextMenu, ...props }: Props) {
+export default function ProtectedImage({
+  className = "",
+  onContextMenu,
+  ...props
+}: Props) {
   const handleContext = useCallback(
     (e: React.MouseEvent) => {
       e.preventDefault();
@@ -29,15 +28,21 @@ export default function ProtectedImage({ className = "", onContextMenu, ...props
 
   return (
     <div
-      className={`protected-image ${className}`}
+      className={`protected-image relative ${className}`}
       onContextMenu={handleContext}
       onDragStart={handleDrag}
+      style={props.fill ? { position: "absolute", inset: 0 } : undefined}
     >
       <Image
         {...props}
+        className={props.fill ? `object-cover ${className}` : className}
         draggable={false}
         onContextMenu={handleContext}
-        style={{ ...props.style, pointerEvents: "none", userSelect: "none" }}
+        style={{
+          ...props.style,
+          pointerEvents: "none",
+          userSelect: "none",
+        }}
       />
     </div>
   );
