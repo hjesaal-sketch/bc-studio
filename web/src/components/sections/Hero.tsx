@@ -1,7 +1,12 @@
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/routing";
+import ProtectedImage from "@/components/ProtectedImage";
 
-export default async function Hero() {
+type Props = {
+  heroUrl?: string;
+};
+
+export default async function Hero({ heroUrl }: Props) {
   const t = await getTranslations("hero");
 
   return (
@@ -34,14 +39,27 @@ export default async function Hero() {
         </div>
       </div>
 
-      <div className="relative bg-[#111] min-h-[50vh] lg:min-h-full flex items-end justify-center overflow-hidden">
+      <div className="relative bg-[#111] min-h-[50vh] lg:min-h-full overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent z-10" />
-        <div className="relative z-0 w-full h-full flex items-center justify-center text-white/40 text-sm">
-          <div className="text-center p-8">
-            <p className="text-xs tracking-widest uppercase mb-2">LA ARTISTA EN EL ESTUDIO</p>
-            <p className="text-[13px] opacity-60">Imagen desde Sanity</p>
+        {heroUrl ? (
+          <ProtectedImage
+            src={heroUrl}
+            alt="Breidy Cobo"
+            fill
+            className="object-cover"
+            sizes="(max-width: 1024px) 100vw, 45vw"
+            priority
+          />
+        ) : (
+          <div className="absolute inset-0 flex items-center justify-center text-white/40 text-sm">
+            <div className="text-center p-8 z-20">
+              <p className="text-xs tracking-widest uppercase mb-2">
+                LA ARTISTA EN EL ESTUDIO
+              </p>
+              <p className="text-[13px] opacity-60">Imagen desde Sanity</p>
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </section>
   );
