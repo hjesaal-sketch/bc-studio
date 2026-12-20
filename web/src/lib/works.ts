@@ -34,6 +34,18 @@ const settingsQuery = groq`
   }
 `;
 
+const journalQuery = groq`
+  *[_type == "journalEntry"] | order(date desc, order asc) {
+    _id, date, quote
+  }
+`;
+
+const exhibitionsQuery = groq`
+  *[_type == "exhibition"] | order(year desc) {
+    _id, title, year, venue, type, url
+  }
+`;
+
 export async function getWorks() {
   try {
     const works = (await client.fetch(worksQuery)) as Work[];
@@ -62,18 +74,42 @@ export async function getSettings() {
     let spaceUrl: string | undefined;
 
     if (settings.heroImage?.asset) {
-      try { heroUrl = urlFor(settings.heroImage).width(1600).quality(85).url(); } catch {}
+      try {
+        heroUrl = urlFor(settings.heroImage).width(1600).quality(85).url();
+      } catch {}
     }
     if (settings.studioPortrait?.asset) {
-      try { studioUrl = urlFor(settings.studioPortrait).width(1000).quality(85).url(); } catch {}
+      try {
+        studioUrl = urlFor(settings.studioPortrait).width(1000).quality(85).url();
+      } catch {}
     }
     if (settings.spaceImage?.asset) {
-      try { spaceUrl = urlFor(settings.spaceImage).width(1400).quality(85).url(); } catch {}
+      try {
+        spaceUrl = urlFor(settings.spaceImage).width(1400).quality(85).url();
+      } catch {}
     }
 
     return { settings, heroUrl, studioUrl, spaceUrl };
   } catch (e) {
     console.error("Sanity settings fetch error:", e);
     return { settings: null };
+  }
+}
+
+export async function getJournal() {
+  try {
+    return (await client.fetch(journalQuery)) || [];
+  } catch (e) {
+    console.error("Sanity journal fetch error:", e);
+    return [];
+  }
+}
+
+export async function getExhibitions() {
+  try {
+    return (await client.fetch(exhibitionsQuery)) || [];
+  } catch (e) {
+    console.error("Sanity exhibitions fetch error:", e);
+    return [];
   }
 }
