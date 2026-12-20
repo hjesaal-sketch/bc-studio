@@ -5,7 +5,7 @@ import Espacio from "@/components/sections/Espacio";
 import Estudio from "@/components/sections/Estudio";
 import Journal from "@/components/sections/Journal";
 import Contacto from "@/components/sections/Contacto";
-import { getWorks } from "@/lib/works";
+import { getWorks, getSettings } from "@/lib/works";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -15,14 +15,15 @@ export default async function HomePage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const { works, imageUrls } = await getWorks();
+  const [{ works, imageUrls }, { settings, heroUrl, studioUrl, spaceUrl }] =
+    await Promise.all([getWorks(), getSettings()]);
 
   return (
     <>
-      <Hero />
+      <Hero heroUrl={heroUrl} />
       <Obras works={works} imageUrls={imageUrls} />
-      <Espacio />
-      <Estudio />
+      <Espacio spaceUrl={spaceUrl} />
+      <Estudio studioUrl={studioUrl} settings={settings} />
       <Journal />
       <Contacto />
     </>
